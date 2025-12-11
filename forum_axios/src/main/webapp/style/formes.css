@@ -1,0 +1,41 @@
+@charset "UTF-8";
+
+.modal-split {
+	display: flex;
+	height: 100%;
+}
+
+.formeCadastro{
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+}
+
+.formeCadastro input{
+	width: 100%;
+	padding: 10px;
+}
+
+.modal-form {
+	flex: 1;
+	padding: 20px;
+}
+
+.footer-modal{
+	display:flex;
+	justify-content: start;
+	gap:10px;
+	padding: 10px;
+}
+
+.user-logged-in {
+	display: none;
+}
+
+
+.area_login_cadastro{
+	display: flex;
+	width: 100%;
+	gap: 10px
+}
+
